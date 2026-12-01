@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1216"/>
+      <stop offset="0.6" stop-color="#151B22"/>
+      <stop offset="1" stop-color="#1C232C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#F07A35" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#F07A35" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hex" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F59A5A"/>
+      <stop offset="1" stop-color="#E0661F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="20" fill="none" stroke="#2A323C"/>
+  <!-- logo -->
+  <g transform="translate(150 150)">
+    <polygon points="0,-72 62,-36 62,36 0,72 -62,36 -62,-36" fill="url(#hex)"/>
+    <polygon points="0,-44 38,-22 38,22 0,44 -38,22 -38,-22" fill="none" stroke="#0E1216" stroke-width="7" stroke-linejoin="round"/>
+    <line x1="0" y1="0" x2="0" y2="44" stroke="#0E1216" stroke-width="7"/>
+    <line x1="0" y1="0" x2="-38" y2="-22" stroke="#0E1216" stroke-width="7"/>
+    <line x1="0" y1="0" x2="38" y2="-22" stroke="#0E1216" stroke-width="7"/>
+  </g>
+  <text x="260" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#F07A35" font-weight="600" letter-spacing="3">SISTEMA DE INVENTARIO</text>
+  <text x="258" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" fill="#F5F7FA" font-weight="800">Base <tspan fill="#F07A35">&amp;</tspan> Build</text>
+  <text x="260" y="228" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#9AA5B1">Control de inventario para ferreterías · PHP + MySQL</text>
+</svg>
