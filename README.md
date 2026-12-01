@@ -11,7 +11,6 @@
   <img src="https://img.shields.io/badge/MySQL%20%2F%20MariaDB-151B22?style=flat-square&logo=mysql&logoColor=F07A35" alt="MySQL">
   <img src="https://img.shields.io/badge/XAMPP-151B22?style=flat-square&logo=xampp&logoColor=F07A35" alt="XAMPP">
   <img src="https://img.shields.io/badge/HTML5%20%2B%20CSS3-151B22?style=flat-square&logo=html5&logoColor=F07A35" alt="HTML y CSS">
-  <img src="https://img.shields.io/badge/Proyecto%20Final-Ciclo%20IV%20·%202026-F07A35?style=flat-square&labelColor=151B22" alt="Ciclo IV">
 </p>
 
 ---
@@ -99,7 +98,7 @@ Base de datos **`bd_ferreteria`** con seis tablas relacionadas mediante claves p
 2. Clona el repositorio dentro de `htdocs`:
    ```bash
    cd C:/xampp/htdocs
-   git clone <url-de-este-repositorio>
+    git clone https://github.com/dev-mancin/ERP_Base_Build.git
    ```
 3. Abre **phpMyAdmin** (`http://localhost/phpmyadmin`), crea la base de datos `bd_ferreteria` e importa el script SQL incluido en el repositorio.
 4. Revisa los datos de conexión (host, usuario y contraseña de MySQL) en el archivo de configuración del proyecto.
@@ -112,20 +111,6 @@ Base de datos **`bd_ferreteria`** con seis tablas relacionadas mediante claves p
 ## Alcance
 
 **No incluye** facturación electrónica, integración con cajas o lectores de código de barras, exportación a PDF/Excel, control de lotes o vencimientos, ni recuperación de contraseña por correo. Estas mejoras quedan propuestas para versiones futuras.
-
----
-
-## Equipo
-
-<table>
-  <tr>
-    <td align="center"><b>Mancin Rafael Edoardo</b><br><sub>Desarrollador</sub></td>
-    <td align="center"><b>Feliz Huerta Cristopher</b><br><sub>Desarrollador</sub></td>
-  </tr>
-</table>
-
-**Docente:** Ing. Franco Sánchez Rodríguez
-**Institución:** Instituto de Educación Superior Público - Chancay · 2026 - IV
 
 ---
 
